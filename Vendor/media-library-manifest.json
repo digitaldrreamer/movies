@@ -1,0 +1,225 @@
+{
+  "source": "IINA.v1.5.0.dmg",
+  "libraries": [
+    {
+      "file": "libSvtAv1Enc.4.dylib",
+      "sha256": "c1e740f7a11c6cad769303d904536af1d751508c10dc944f5fcabc0d4f3e3f23",
+      "bytes": 12150192
+    },
+    {
+      "file": "libarchive.13.dylib",
+      "sha256": "e86aac6a71fb2b7979cf3f94b72a5fc2bfb4ae60471740b8c39086cbd8a30ac4",
+      "bytes": 1695040
+    },
+    {
+      "file": "libass.9.dylib",
+      "sha256": "d28253c9db9a4cac08055e7a8c32bc736e6c09945c61cc7bfdd2bec906479962",
+      "bytes": 593696
+    },
+    {
+      "file": "libavcodec.63.dylib",
+      "sha256": "1a6e1c47c6799927de9fde906674eb368ba85d90b59b5164def259dc5cc17300",
+      "bytes": 29230000
+    },
+    {
+      "file": "libavdevice.63.dylib",
+      "sha256": "4a2992d2abba7a2dd83e7a5aba702ae742c2872b39bfca42888456ec16267db8",
+      "bytes": 231216
+    },
+    {
+      "file": "libavfilter.12.dylib",
+      "sha256": "1d9171d301662007ea9050ca04c3c00275c2f1bafe92121f18301b4cd690fb6c",
+      "bytes": 9435024
+    },
+    {
+      "file": "libavformat.63.dylib",
+      "sha256": "b91e9827cd3190988135164a050674f716049fb7c6c8f996c904a03c236b1351",
+      "bytes": 5265568
+    },
+    {
+      "file": "libavutil.61.dylib",
+      "sha256": "cb56decbebd361858bd7d86c65e965507cfec4728bfbdde20fccf3e0a0c59129",
+      "bytes": 1643552
+    },
+    {
+      "file": "libbluray.3.dylib",
+      "sha256": "da3a8730aa005c8175b2d1a4df1e3190e8ebad15e2dc37313377636d70d2a07d",
+      "bytes": 819728
+    },
+    {
+      "file": "libbrotlicommon.1.dylib",
+      "sha256": "fb7075420058b0602d32ecfd9af5c4b255a1029ba2dc2ce2eec7e286cfae13c2",
+      "bytes": 397120
+    },
+    {
+      "file": "libbrotlidec.1.dylib",
+      "sha256": "491a64d51063072b8c4a49d7dc707be385057c798f10b320f4b4bbfaf4f6856d",
+      "bytes": 202432
+    },
+    {
+      "file": "libbrotlienc.1.dylib",
+      "sha256": "2cee4777b0ac413c7953a5e72a0636f181ea90e1c41fe92edbf3a58e88e63c55",
+      "bytes": 1685472
+    },
+    {
+      "file": "libbs2b.0.dylib",
+      "sha256": "cd914764efd9109ac6c0c3f8dd2422b091028ee53f0b577169a45af4caf369fc",
+      "bytes": 137200
+    },
+    {
+      "file": "libdav1d.7.dylib",
+      "sha256": "6f88850f0e316f38c3bc5a673adbddfde47189dbc6dd0a3c2059f52a45f6cb8d",
+      "bytes": 3284432
+    },
+    {
+      "file": "libfontconfig.1.dylib",
+      "sha256": "c01301a58e7d85458ac5b83bdd6d7cc9cafaf387d243e6cb9b33ac996f50a692",
+      "bytes": 814368
+    },
+    {
+      "file": "libfreetype.6.dylib",
+      "sha256": "0d7e4499686bd3c18edb1a3f252ed4a968a38926e3fee4b28fed8bd6efb7ec9f",
+      "bytes": 1533936
+    },
+    {
+      "file": "libfribidi.0.dylib",
+      "sha256": "f03d9595ad59deaba3ab1bfe76ea815bb69f9e13b0fcd84a111eccdc91e0bdb6",
+      "bytes": 351280
+    },
+    {
+      "file": "libharfbuzz.0.dylib",
+      "sha256": "c3b8cb4279110cbf314eccec60956e49d6352978d416c56b8bf02e1c1dab04a7",
+      "bytes": 2936832
+    },
+    {
+      "file": "libjpeg.62.dylib",
+      "sha256": "6fb1f1bdec2871bab718045cf5767239e941c6d49cb852ae36360a24f673a0ad",
+      "bytes": 1616688
+    },
+    {
+      "file": "libjxl.0.11.dylib",
+      "sha256": "711dda492da284e8c8af5ca43a034014d2821878a0a89da958e77096fa8e5eb6",
+      "bytes": 6422800
+    },
+    {
+      "file": "libjxl_cms.0.11.dylib",
+      "sha256": "3e63e70ffaadaa4f038a03f98e1183826225af6450ebd7f079fc953bf67f18da",
+      "bytes": 977664
+    },
+    {
+      "file": "libjxl_threads.0.11.dylib",
+      "sha256": "580ca805d966fcb37120f51c54ee91c8b0ba28f923acf398be1db2d5d510ab3d",
+      "bytes": 137552
+    },
+    {
+      "file": "liblcms2.2.dylib",
+      "sha256": "5c78a90a8092e72147a37c27859a401c92be131335820a5a8c12eaa4e192bf58",
+      "bytes": 863728
+    },
+    {
+      "file": "libluajit-5.1.2.dylib",
+      "sha256": "4e9329051fc74b9dc309486ff9c683d1dc630d8958cea541dd04ac99be39e8e9",
+      "bytes": 1443520
+    },
+    {
+      "file": "liblz4.1.dylib",
+      "sha256": "692e09711433643656e517eb0182b3c222afbdde0238458420452c2442ff4ebe",
+      "bytes": 441168
+    },
+    {
+      "file": "libmpv.2.dylib",
+      "sha256": "64247b1b41eabfa3b24e579cb747f098bf6852f2dd727a856db3f2ebd89af6e8",
+      "bytes": 8511472
+    },
+    {
+      "file": "libmujs.dylib",
+      "sha256": "3e5e97a9a8c792c17e619567c072bf17ab6694821a5429698b8df0fac446750e",
+      "bytes": 863728
+    },
+    {
+      "file": "libogg.0.dylib",
+      "sha256": "72e6e2554916f5871e0164c7a36dd4ea45257f9b8706a1051a30277f03be638d",
+      "bytes": 170256
+    },
+    {
+      "file": "libplacebo.360.dylib",
+      "sha256": "11e0b5b80ac98e73dc4b644b50a580e5f25104d01d18509b57f5b862a6a64c27",
+      "bytes": 1950416
+    },
+    {
+      "file": "librubberband.3.dylib",
+      "sha256": "7c5ced74f7af9392c3b7a03e5fed003007fe9fccfe4197926276f47c690dd9cc",
+      "bytes": 1000608
+    },
+    {
+      "file": "libsharpyuv.0.dylib",
+      "sha256": "93edf5a034abaaae9ac291b42841bcf58e0bee051c7502013b17408d8bae0a19",
+      "bytes": 167984
+    },
+    {
+      "file": "libsoxr.0.dylib",
+      "sha256": "1bf4950dd0ae31949020ce6319cd32322f80eec5f8cff5d42e9e92079f42de4b",
+      "bytes": 551568
+    },
+    {
+      "file": "libspeex.1.dylib",
+      "sha256": "b35383a60e077770fd3eac9e528ab5977d3371172c296792987027b587728c05",
+      "bytes": 371808
+    },
+    {
+      "file": "libswresample.7.dylib",
+      "sha256": "93ebf463362c0b6dda2b54987ba1a1614df5ab8e0c402a48a183b578ef415efc",
+      "bytes": 335056
+    },
+    {
+      "file": "libswscale.10.dylib",
+      "sha256": "30eea85f5201c165ac2f4e1f7b0f309bbff398da78f9bb72afd19276de7128e5",
+      "bytes": 2884352
+    },
+    {
+      "file": "libuchardet.0.dylib",
+      "sha256": "f525b632975a7d72bb41a41b599093c1b8af582b4b35ea9bfa86bcc2f9ff39e6",
+      "bytes": 502624
+    },
+    {
+      "file": "libudfread.3.dylib",
+      "sha256": "a4d1db58da0564c969b0f83f797d9cba1d680eba50694c6ba1ca77862cfe225b",
+      "bytes": 169552
+    },
+    {
+      "file": "libunibreak.7.dylib",
+      "sha256": "866dd50d336f95465cf2c0b8ded9a103803025dfce2f2bcb85debe463ff8356f",
+      "bytes": 422560
+    },
+    {
+      "file": "libvorbis.0.dylib",
+      "sha256": "0a52fbf9e5d88df3a4f0b3e824b3ee65fc201659c1338d753bcfca3ac7961e79",
+      "bytes": 569264
+    },
+    {
+      "file": "libvorbisenc.2.dylib",
+      "sha256": "b92e515d7d23bd69956fd9286b21a2f2a5f781d0e79bd88c9a3e96cab58bfb9c",
+      "bytes": 1554208
+    },
+    {
+      "file": "libwebp.7.dylib",
+      "sha256": "ff18b3c0314a1e51c24c07f5f056f14db5937d1db642be684b82e26864a6bf3f",
+      "bytes": 1201008
+    },
+    {
+      "file": "libwebpmux.3.dylib",
+      "sha256": "b8cca61a3ecf192f4b5f12e390bdd9041c5e2c38af4b49e5602fd574c79c1ece",
+      "bytes": 204304
+    },
+    {
+      "file": "libzimg.2.dylib",
+      "sha256": "be6f7565426ea3f41a98b6136984ac663644b4c45afeab8d5229e18936491a12",
+      "bytes": 1145520
+    },
+    {
+      "file": "libzstd.1.dylib",
+      "sha256": "dddd4e4c8e2ded28022c6550b94b50ca4e649f3b19e8f4932fca446a520a22ad",
+      "bytes": 1844144
+    }
+  ]
+}
